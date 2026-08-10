@@ -1,0 +1,6 @@
+{
+  "name": "Tip Calculator",
+  "description": "A clean and interactive tip calculator with adjustable percentage slider, preset options, and bill splitting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
